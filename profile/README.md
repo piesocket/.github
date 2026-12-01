@@ -1,4 +1,3 @@
-::: {align="center"}
 # PieSocket
 
 ### Realtime communication, made easy as pie.
