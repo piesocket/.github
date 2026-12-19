@@ -170,6 +170,7 @@ guidelines.
     Started](https://piehost.com/docs/3.0/piesocket-getting-started)
 -   [PieSocket Documentation](https://piehost.com/docs/3.0)
 -   [WebSocket API](https://piehost.com/docs/3.0/websocket-api)
+-   [WebSocket Tester](https://piehost.com/websocket-tester)
 -   [Laravel Echo](https://piehost.com/docs/3.0/laravel-echo)
 -   [Self-hosted
     PieSocket](https://piehost.com/docs/3.0/self-hosted-piesocket)
